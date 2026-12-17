@@ -16,9 +16,9 @@ Abra o arquivo index.html no navegador, com as imagens na mesma pasta.
 
 ## Contribuições e responsabilidades (Java Script)
 - Beatriz Almeida Lima: implementação da função mostrarProdutos
-- Emilly Maria da Silva Medeiros: implementação do array e da função atualizarCard
-- Jayene Stefanny Souza da Silva: implementação da função pesquisar
-- Isabelle Monteiro de Melo: implementação da função mostrarTodos
+- Emilly Maria da Silva Medeiros: implementação da função mostrarTodos
+- Jayene Stefanny Souza da Silva: implementação do array e da função atualizarCard
+- Isabelle Monteiro de Melo: implementação da função pesquisar
 
 ## Componentes reaproveitados
 (preencher se o HTML/CSS veio de um trabalho anterior)
