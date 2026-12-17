@@ -39,3 +39,25 @@ function mostrarProdutos(itens) {
     lista.appendChild(card);
   });
 }
+
+function atualizarCard(card, botao, produto) {
+  card.classList.toggle("card--marcado", produto.marcado);
+  botao.textContent = produto.marcado ? "Remover" : "Comprar";
+}
+
+function pesquisar(evento) {
+  evento.preventDefault(); 
+  const termo = campoBusca.value.trim().toLowerCase();
+
+  if (termo === "") {
+    mensagem.textContent = "Digite algo para pesquisar.";
+    return;
+  }
+
+  const encontrados = produtos.filter(function (produto) {
+    return produto.nome.toLowerCase().includes(termo);
+  });
+
+  mostrarProdutos(encontrados);
+  mensagem.textContent = encontrados.length === 0 ? "Nenhum produto encontrado." : "";
+}
