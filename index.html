@@ -14,120 +14,42 @@
     </div>
   <nav class="navbar">
     <ul>
-      <li><a href="#" onclick="return false" class="nav__texto">Início</a></li>
-      <li><a href="#" onclick="return false" class="nav__texto">Sobre</a></li>
-      <li><a href="#" onclick="return false" class="nav__texto">Produto</a></li>
-      <li><a href="#" onclick="return false" class="nav__texto">Contato</a></li>
+      <li><a href="#inicio" class="nav__texto">Início</a></li>
+      <li><a href="#contato" class="nav__texto">Sobre</a></li>
+      <li><a href="#lista-produtos" class="nav__texto">Produto</a></li>
+      <li><a href="#contato" class="nav__texto">Contato</a></li>
     </ul>
   </nav>
-  <div>
-    <button type="button" class="btn"><img src="foto_lupa.png" alt="Buscar"></button>
-    <button type="button" class="btn"><img src="foto_avatar.png" alt="Buscar"></button>
-  </div>
+  <div></div>
 </header>
 
 <main>
-  <section class="hero">
+  <section class="hero" id="inicio">
     <div class="hero-texto">
       <h1>O melhor café da sua vida</h1>
       <p>Grãos selecionados, torra fresca e aquele cheirinho que abraça.</p>
-      <button type="button" class="btn">Compre</button>
+      <a href="#lista-produtos" class="btn">Compre</a>
     </div>
     <img src="foto_hero.png" alt="Xícara de café SEB" class="img__hero">
   </section>
 
-  <section class="secao-produtos">
-    <h2 class="titulo-secao">Pedidos em destaque</h2>
-
-    <div class="produtos-grid">
-      <article class="card">
-        <span class="badge badge--destaque">Destaque</span>
-        <img src="cafe-irish.webp" alt="Produto em destaque">
-        <h2>Irish</h2>
-        <p>O clássico irlandês que combina a energia do café com o calor do uísque e creme.</p>
-        <button type="button" class="btn">Comprar</button>
-      </article>
-
-      <article class="card">
-        <span class="badge badge--destaque">Destaque</span>
-        <img src="cafe-macchiato.webp" alt="Produto em destaque 2">
-        <h2>Macchiato</h2>
-        <p>Espresso marcante cortado com um toque cremoso de espuma de leite.</p>
-        <button type="button" class="btn">Comprar</button>
-      </article>
-
-      <article class="card">
-        <span class="badge badge--destaque">Destaque</span>
-        <img src="cafe-moka.webp" alt="Produto em destaque 3">
-        <h2>Moka</h2>
-        <p>Espresso com leite vaporizado e uma calda artesanal de chocolate cremoso.</p>
-        <button type="button" class="btn">Comprar</button>
-      </article>
-    </div>
+  <section class="busca" aria-label="Busca de produtos">
+    <form id="form-busca" class="busca__form">
+      <label for="campo-busca">Buscar no cardápio</label>
+      <input type="search" id="campo-busca" placeholder="Ex.: moka">
+      <button type="submit" class="btn">Buscar</button>
+      <button type="button" class="btn btn--secundario" id="limpar-busca">Mostrar todos</button>
+    </form>
+    <p id="mensagem-busca" aria-live="polite"></p>
   </section>
 
-  <section class="secao-produtos">
-    <h2 class="titulo-secao">Cardápio</h2>
-
-    <div class="produtos-grid">
-      <article class="card">
-        <span class="badge badge--cardapio">Cardápio</span>
-        <img src="foto_cardapio.jpg" alt="Item do cardápio">
-        <h2>Salgados</h2>
-        <p>Quentinhos, crocantes por fora e macios por dentro.</p>
-        <button type="button" class="btn">Comprar</button>
-      </article>
-
-      <article class="card">
-        <span class="badge badge--cardapio">Cardápio</span>
-        <img src="doces-tortas.jpg" alt="Item do cardápio 2">
-        <h2>Doces e Tortas</h2>
-        <p>Fatias generosas, cremosas e irresistíveis.</p>
-        <button type="button" class="btn">Comprar</button>
-      </article>
-
-      <article class="card">
-        <span class="badge badge--cardapio">Cardápio</span>
-        <img src="cafeterias-coffee-shop.webp" alt="Item do cardápio 2">
-        <h2>Cafés</h2>
-        <p>Bebidas com o sabor puro e marcante do grão selecionado.</p>
-        <button type="button" class="btn">Comprar</button>
-      </article>
-    </div>
-  </section>
-
-  <section class="secao-produtos">
-    <h2 class="titulo-secao">Mais pedidos</h2>
-
-    <div class="produtos-grid">
-      <article class="card">
-        <span class="badge badge--mais-pedido">Mais pedido</span>
-        <img src="croissant-recheado.webp" alt="Item mais pedido">
-        <h2>Croissant</h2>
-        <p>Massa folhada francesa, dourada, crocante e que derrete na boca.</p>
-        <button type="button" class="btn">Comprar</button>
-      </article>
-
-      <article class="card">
-        <span class="badge badge--mais-pedido">Mais pedido</span>
-        <img src="cheesecake-morango.jpg" alt="Item mais pedido 2">
-        <h2>Cheesecake de Morango</h2>
-        <p>Base crocante com creme aveludado e calda artesanal de morango.</p>
-        <button type="button" class="btn">Comprar</button>
-      </article>
-
-      <article class="card">
-        <span class="badge badge--mais-pedido">Mais pedido</span>
-        <img src="cafe-espresso.jpg" alt="Item mais pedido 2">
-        <h2>Expresso</h2>
-        <p>Café puro, denso e encorpado, extraído sob alta pressão com sabor e aroma intensos.</p>
-        <button type="button" class="btn">Comprar</button>
-      </article>
-    </div>
+  <section class="secao-produtos" aria-labelledby="titulo-cardapio">
+    <h2 class="titulo-secao" id="titulo-cardapio">Cardápio</h2>
+    <div class="produtos-grid" id="lista-produtos"></div>
   </section>
 </main>
 
-<footer>
+<footer id="contato">
   <section>
     <h2>Entre em contato</h2>
     <form onsubmit="return false">
@@ -142,6 +64,8 @@
     <img src="foto_logo.png" alt="Logo da Cafeteria SEB">
   </div>
 </footer>
+
+<script src="script.js"></script>
 
 </body>
 </html>
