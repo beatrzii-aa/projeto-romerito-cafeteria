@@ -61,3 +61,14 @@ function pesquisar(evento) {
   mostrarProdutos(encontrados);
   mensagem.textContent = encontrados.length === 0 ? "Nenhum produto encontrado." : "";
 }
+
+function mostrarTodos() {
+  campoBusca.value = "";
+  mensagem.textContent = "";
+  mostrarProdutos(produtos);
+}
+
+document.querySelector("#form-busca").addEventListener("submit", pesquisar);
+document.querySelector("#limpar-busca").addEventListener("click", mostrarTodos);
+
+mostrarProdutos(produtos);
