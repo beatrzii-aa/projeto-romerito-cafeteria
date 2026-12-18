@@ -35,3 +35,6 @@ Abra o arquivo index.html no navegador, com as imagens na mesma pasta.
 
 ## Utilização da IA
 A IA foi utilizada para corrigir erros no código e como ferramenta de estudo de outros códigos.
+
+## Link do vídeo
+https://youtu.be/-_DKmozb-s8?feature=shared
